@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Only Us 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div id="login-box">
+  <h2>Only Us 💕</h2>
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Enter</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="content" style="display:none;">
+
+  <header>
+    <h1>Our Secret World 💖</h1>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+    <h2>About You</h2>
+    <p id="typing"></p>
+  </section>
+
+  <!-- GALLERY -->
+  <section>
+    <h2>Memories 📸</h2>
+    <div class="gallery">
+      <img src="images/1.jpg">
+      <img src="images/2.jpg">
+      <img src="images/3.jpg">
+    </div>
+  </section>
+
+  <!-- MESSAGES -->
+  <section>
+    <h2>Messages 💌</h2>
+    <textarea id="msgInput"></textarea>
+    <button onclick="sendMessage()">Send</button>
+    <div id="msgList"></div>
+  </section>
+
+  <!-- QUESTION -->
+  <section id="question">
+    <h2>One Question 😌</h2>
+    <p>Will you always stay with me?</p>
+    <button id="yes">Yes 💖</button>
+    <button id="no">No 🙃</button>
+  </section>
+
+  <!-- MUSIC -->
+  <section>
+    <h2>Our Songs 🎶</h2>
+    <audio controls src="music/song1.mp3"></audio>
+    <audio controls src="music/song2.mp3"></audio>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
