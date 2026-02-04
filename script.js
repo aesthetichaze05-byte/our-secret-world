@@ -19,7 +19,10 @@ window.login = function () {
       document.getElementById("content").style.display = "block";
       startTyping();
     })
-    .catch(() => alert("This place is only for us 💔"));
+    .catch((error) => {
+      alert("Login failed. Only us 💔");
+      console.error(error);
+    });
 };
 
 const text = "You are my peace, my chaos, my forever person 💖";
